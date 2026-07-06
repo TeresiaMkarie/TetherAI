@@ -1,4 +1,3 @@
-
 // Main RN/Expo thread: UI + local AI inference (QVAC).
 // All P2P networking is delegated to the Bare thread over RPC — see backend/backend.mjs.
 //
@@ -195,6 +194,3 @@ const styles = StyleSheet.create({
   ai: { color: '#2a6', marginVertical: 4 },
   prediction: { color: '#a52', marginVertical: 4 }
 })
-
-
-
